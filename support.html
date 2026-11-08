@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Stream Recorder 지원</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+    body { margin: 0; background: #f5f7fb; color: #172033; }
+    main { box-sizing: border-box; max-width: 840px; margin: 0 auto; padding: 48px 24px 72px; }
+    article { background: #fff; border: 1px solid #dfe5ef; border-radius: 16px; padding: 36px clamp(24px, 5vw, 56px); box-shadow: 0 12px 32px rgb(25 40 70 / 8%); }
+    h1 { margin-top: 0; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; }
+    h2 { margin-top: 2.2rem; font-size: 1.25rem; border-bottom: 1px solid #e7ebf2; padding-bottom: .35rem; }
+    p, li { margin: .8rem 0; }
+    .updated, footer { color: #5c6b82; font-size: .95rem; }
+    a { color: #2458b8; }
+    footer { margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Stream Recorder 지원</h1>
+      <p class="updated">최종 수정일: 2026-11-08</p>
+      <p>Stream Recorder는 사용자가 직접 시작한 웹 미디어 녹화와, 지원되는 HLS·DASH 스트림의 로컬 저장을 돕는 Chrome 확장 프로그램입니다. MP4 또는 MKV로 저장할 수 있습니다. 사이트와 플레이어별 지원 범위는 다르며 모든 영상에서 동작하지는 않습니다.</p>
+
+      <h2>다운로드가 시작되지 않을 때</h2>
+      <ol>
+        <li>확장 프로그램의 데이터 처리 안내에 동의했는지 확인합니다.</li>
+        <li>영상 페이지를 새로고침한 뒤 재생을 시작하고, 확장 프로그램에서 미디어가 감지되는지 확인합니다.</li>
+        <li>HLS 또는 DASH 다운로드는 접근 가능한 비암호화 스트림에서만 지원됩니다. 사이트의 로그인·지역·DRM 제한은 우회하지 않습니다.</li>
+        <li>브라우저나 플레이어가 제공하는 형식이 지원 범위와 다르면 일반 녹화 기능을 시도할 수 있습니다. 녹화는 재생 중 새로 전달되는 미디어만 받을 수 있습니다.</li>
+      </ol>
+
+      <h2>문의하기</h2>
+      <p>문제와 재현 절차를 <a href="https://github.com/dinoforge/stream-recorder/issues">Stream Recorder 지원 이슈</a>에 남겨 주세요. 이슈와 댓글은 공개됩니다. 계정 정보, 이메일 주소, 쿠키, 토큰, 비밀번호, 서명 query가 포함된 전체 URL, 비공개 영상 정보는 올리지 마세요. 가능하면 민감정보를 제거한 오류 문구와 브라우저 버전, 재현 단계만 적어 주세요.</p>
+
+      <h2>개인정보</h2>
+      <p>확장 프로그램의 데이터 처리 방식은 <a href="https://dinoforge.github.io/dinoforge-public/">개인정보처리방침</a>에서 확인할 수 있습니다. 문의 이슈는 공개 게시판이므로 개인정보나 인증정보를 포함하지 마세요.</p>
+    </article>
+    <footer>Stream Recorder · <a href="https://github.com/dinoforge/stream-recorder">소스 저장소</a></footer>
+  </main>
+</body>
+</html>
+
