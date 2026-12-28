@@ -37,11 +37,12 @@
 
 
       <h2>개발 검증에 사용한 공개 시험 사이트</h2>
-      <p>아래는 2026-12-27 Windows Chrome 격리 프로필에서 Stream Recorder 3.2.0 개발 빌드로 확인한 공개 표본입니다. 특정 표본의 결과이며 같은 사이트의 다른 영상이나 전체 사이트의 지원을 뜻하지 않습니다. 이 고정 목록은 사용자의 방문 기록이 아니며 확장 프로그램은 사용자의 사이트 목록을 개발자 서버로 보내지 않습니다.</p>
+      <p>아래는 2026-12-27~2026-12-28 Windows Chrome 격리 프로필에서 Stream Recorder 3.2.0 개발 빌드로 확인한 공개 표본입니다. 특정 표본의 결과이며 같은 사이트의 다른 영상이나 전체 사이트의 지원을 뜻하지 않습니다. 이 고정 목록은 사용자의 방문 기록이 아니며 확장 프로그램은 사용자의 사이트 목록을 개발자 서버로 보내지 않습니다.</p>
       <ul>
         <li><a href="https://pbs.github.io/test-streams/pbs/test-pattern-muxed-fmp4/pbs-bars_muxed-avc.m3u8">PBS 공개 HLS 표본</a>: 90.057초 MP4 저장과 전체 디코딩을 확인했습니다.</li>
         <li><a href="https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd">Shaka Angel One DASH 표본</a>: VP9/Opus 60.006초 MP4 저장, 원본 인코딩 트랙 일치, 전체 디코딩과 시작·중간·끝 탐색을 확인했습니다.</li>
         <li><a href="https://test-streams.mux.dev/x36xhzz/url_0/url_462/193039199_mp4_h264_aac_hd_7.ts">Mux 공개 MPEG-TS 표본</a>: 10.023초 MP4 저장, 영상 600프레임·음성 430프레임의 원본 일치, 전체 디코딩과 탐색을 확인했습니다.</li>
+        <li><a href="https://loremfile.dev/hls/720p-10s/index.m3u8">LoremFile 공개 MPEG-TS HLS 표본</a>: 2026-12-28, 격리 Chrome에서 로컬 Video.js 10.0.1/HLS.js 호환 fixture를 통해 10.027초·1280×720 MP4(3,992,012바이트)를 저장하고 영상·음성 전체 디코딩을 확인했습니다. 공개 스트림 표본을 시험했으며 LoremFile 웹사이트 자체는 시험하지 않았습니다.</li>
         <li><a href="https://hlsjs.video-dev.org/demo/">hls.js 데모</a>와 <a href="https://shaka-project.github.io/shaka-player-release/demo/">Shaka Player 데모</a>: 공개 HLS 표본 재생과 확장 팝업의 후보·화질 감지를 확인했습니다. 이 두 데모 페이지에서는 전체 파일 저장을 시험하지 않았습니다.</li>
       </ul>
       <p>이 결과는 공개 시험 표본의 개발 검증 기록입니다. DRM, 로그인·지역 제한 또는 보호된 콘텐츠에 대한 접근을 시험하거나 우회하지 않았습니다.</p>
