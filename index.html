@@ -36,22 +36,6 @@
       <p>새로 저장하는 영상은 MP4가 기본이며, 지원되는 소스는 소리만 MP3로 저장할 수 있습니다. 이전 버전에서 준비된 MKV가 기기에 남아 있으면 기존 형식으로 복구할 수 있습니다. 결과 파일은 Chrome 다운로드를 통해 기기에 저장됩니다.</p>
 
 
-      <h2>개발 검증에 사용한 공개 시험 사이트</h2>
-      <p>아래는 2026-12-27~2026-12-28 Windows Chrome 격리 프로필에서 Stream Recorder 3.2.0 개발 빌드로 확인한 공개 표본입니다. 특정 표본의 결과이며 같은 사이트의 다른 영상이나 전체 사이트의 지원을 뜻하지 않습니다. 이 고정 목록은 사용자의 방문 기록이 아니며 확장 프로그램은 사용자의 사이트 목록을 개발자 서버로 보내지 않습니다.</p>
-      <ul>
-        <li><a href="https://pbs.github.io/test-streams/pbs/test-pattern-muxed-fmp4/pbs-bars_muxed-avc.m3u8">PBS 공개 HLS 표본</a>: 90.057초 MP4 저장과 전체 디코딩을 확인했습니다.</li>
-        <li><a href="https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd">Shaka Angel One DASH 표본</a>: VP9/Opus 60.006초 MP4 저장, 원본 인코딩 트랙 일치, 전체 디코딩과 시작·중간·끝 탐색을 확인했습니다.</li>
-        <li><a href="https://shaka-project.github.io/shaka-player-release/demo/">Shaka Player 데모</a>에서 <a href="https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd">Angel One DASH 표본</a>을 재생했습니다: 2026-12-28, 팝업에서 10개 후보를 감지하고 180×144 · 111 kbps VP9 화질로 60.006초 MP4(1,184,435바이트)를 저장했습니다. Chrome 다운로드 완료, 영상·음성 트랙과 전체 디코딩을 확인했습니다.</li>
-        <li><a href="https://test-streams.mux.dev/x36xhzz/url_0/url_462/193039199_mp4_h264_aac_hd_7.ts">Mux 공개 MPEG-TS 표본</a>: 10.023초 MP4 저장, 영상 600프레임·음성 430프레임의 원본 일치, 전체 디코딩과 탐색을 확인했습니다.</li>
-        <li><a href="https://loremfile.dev/hls/720p-10s/index.m3u8">LoremFile 공개 MPEG-TS HLS 표본</a>: 2026-12-28, 격리 Chrome에서 로컬 Video.js 10.0.1/HLS.js 호환 fixture를 통해 10.027초·1280×720 MP4(3,992,012바이트)를 저장하고 영상·음성 전체 디코딩을 확인했습니다. 공개 스트림 표본을 시험했으며 LoremFile 웹사이트 자체는 시험하지 않았습니다.</li>
-        <li><a href="https://hlsjs.video-dev.org/demo/">hls.js 데모</a>: 2026-12-28, Mux 공개 HLS 표본을 재생하고 팝업에서 320×184 · 246 kbps 화질을 선택해 634.633초 MP4(19,804,100바이트)를 저장했습니다. Chrome 다운로드 완료, 영상·음성 트랙과 전체 디코딩을 확인했습니다.</li>
-        <li><a href="https://hlsjs.video-dev.org/demo/">hls.js 데모</a>에서 <a href="https://demo-public.gvideo.io/videos/2675_iKbrdNMcS9ylGuw/master.m3u8">Gcore 공개 Sprite Fright HLS 표본</a>을 재생했습니다: 2026-12-28, 팝업에서 3개 화질 후보를 감지하고 860×360 · 514 kbps를 선택해 629.917초 MP4(41,925,997바이트)를 저장했습니다. Chrome 다운로드 완료, 영상·음성 트랙과 전체 디코딩을 확인했습니다.</li>
-        <li><a href="https://player.gvideo.co/videos/2675_iKbrdNMcS9ylGuw?autoplay=true">Gcore 내장 플레이어</a>에서 같은 공개 HLS 표본을 재생했습니다: 2026-12-28, 여러 탭 자동 감지를 켜지 않은 상태에서 현재 탭 팝업이 3개 화질 후보를 감지했습니다. 860×360 · 514 kbps를 선택해 629.917초 MP4(41,925,997바이트)를 저장하고 Chrome 다운로드 완료와 영상·음성 트랙의 전체 디코딩을 확인했습니다. 이 결과는 해당 공개 표본 하나에 한정됩니다.</li>
-        <li><a href="https://shaka-project.github.io/shaka-player-release/demo/">Shaka Player 데모</a>: 2026-12-28, 같은 Mux 공개 HLS 표본을 재생하고 팝업에서 320×184 · 246 kbps 화질을 선택해 634.633초 MP4(19,804,100바이트)를 저장했습니다. Chrome 다운로드 완료, 영상·음성 트랙과 전체 디코딩을 확인했습니다.</li>
-        <li><a href="https://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/">DASH-IF dash.js 참조 클라이언트</a>에서 <a href="https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd">Angel One DASH 표본</a>을 재생했습니다: 2026-12-28, 팝업에서 10개 후보를 감지하고 180×144 · 111 kbps VP9 화질로 60.006초 MP4(1,184,435바이트)를 저장했습니다. Chrome 다운로드 완료, 영상·음성 트랙과 전체 디코딩을 확인했습니다.</li>
-      </ul>
-      <p>이 결과는 공개 시험 표본의 개발 검증 기록입니다. DRM, 로그인·지역 제한 또는 보호된 콘텐츠에 대한 접근을 시험하거나 우회하지 않았습니다.</p>
-
       <h2>기기에 남는 정보와 정리</h2>
       <p>설정과 자동 감지에 대한 선택은 브라우저에 저장됩니다. 저장 중이거나 복구가 필요한 작업의 진행 상태, 로컬 임시 파일 정보 및 미디어 조각은 Chrome의 로컬 저장소, IndexedDB 또는 파일 저장소에 남을 수 있습니다. 원본 주소, 서명 매개변수, 쿠키와 토큰은 영속 복구 기록에 저장하지 않습니다.</p>
       <p>이미 완성된 임시 파일은 원본을 다시 받지 않고 저장할 수 있습니다. 일부 비암호화 HLS 다시보기는 Chrome을 다시 연 뒤 원래 페이지에서 같은 영상과 화질을 MP4로 다시 저장하면, 로컬 조각과 원본이 맞는지 확인한 뒤 빠진 구간만 요청할 수 있습니다. 라이브 녹화는 Chrome 재시작 후 자동으로 재개되지 않습니다.</p>
